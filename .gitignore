@@ -1,0 +1,21 @@
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.idea/
+.vscode/
+.env
+
+# Local media — supply your own files; do not commit copyrighted videos.
+assets/*
+!assets/.gitkeep
+*.mp4
+*.mkv
+*.avi
+*.webm
+*.mov
+*.mp3
+*.wav

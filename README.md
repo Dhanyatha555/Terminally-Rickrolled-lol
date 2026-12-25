@@ -1,5 +1,7 @@
 # Terminal Rickroll
 
+Because getting Rickrolled wasn't chaotic enough — now you can experience it entirely in your terminal, in glorious ASCII art with synchronized audio.
+
 Play a **local** video as green ASCII art in Windows Terminal or PowerShell, with the original audio via FFplay.
 
 This project does **not** include any video or music. You supply a file you have the right to play.
